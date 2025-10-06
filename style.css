@@ -1,0 +1,131 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #e8f5f3; /* hijau muda */
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Container utama */
+.container {
+  max-width: 1000px;
+  margin: 40px auto;
+  background: #fff;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0px 6px 15px rgba(0,0,0,0.15);
+}
+
+/* Header profil: foto kiri - teks kanan */
+.profile-header {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  border-bottom: 2px solid #cce7e2;
+  padding-bottom: 20px;
+}
+
+.profile-pic {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid #2e7d68;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+}
+
+.profile-header h1 {
+  font-size: 28px;
+  color: #2e7d68;
+}
+
+.profile-header p {
+  font-size: 15px;
+  color: #555;
+  margin-top: 5px;
+}
+
+/* Section umum */
+section {
+  margin: 25px 0;
+}
+
+section h2 {
+  font-size: 20px;
+  color: #2e7d68;
+  margin-bottom: 12px;
+  border-left: 6px solid #2e7d68;
+  padding-left: 10px;
+}
+
+/* Tentang Saya */
+.about p {
+  background: #f1fcf9;
+  padding: 15px;
+  border-radius: 10px;
+  border: 1px solid #cce7e2;
+}
+
+/* Hobi dalam bentuk card */
+.hobbies ul {
+  display: flex;
+  gap: 15px;
+  list-style: none;
+}
+
+.hobbies li {
+  flex: 1;
+  background: #d9f3ec;
+  padding: 12px;
+  border-radius: 10px;
+  text-align: center;
+  font-weight: bold;
+  color: #2e7d68;
+  transition: transform 0.3s;
+}
+
+.hobbies li:hover {
+  transform: scale(1.05);
+  background: #bce8de;
+}
+
+/* Sosial media grid */
+.social-links {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 12px;
+}
+
+.social-links a {
+  display: block;
+  text-decoration: none;
+  background: #2e7d68;
+  color: white;
+  padding: 10px;
+  border-radius: 8px;
+  text-align: center;
+  font-weight: bold;
+  transition: background 0.3s, transform 0.3s;
+}
+
+.social-links a:hover {
+  background: #256155;
+  transform: translateY(-3px);
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px;
+  margin-top: 25px;
+  background: #2e7d68;
+  color: white;
+  border-radius: 0 0 15px 15px;
+  font-size: 14px;
+}
